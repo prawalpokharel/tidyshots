@@ -1,0 +1,3 @@
+include LICENSE README.md
+recursive-include tests *.py
+include docs/demo.gif docs/make_demo_gif.py
